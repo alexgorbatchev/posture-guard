@@ -9,11 +9,11 @@ build:
 
 # Run in human-facing interactive mode
 run *args:
-    go run ./cmd/posture-guard {{args}}
+    go run ./cmd/posture-guard {{ args }}
 
 # Run in agent-facing token-conservative mode
 run-ai *args:
-    AGENT=1 go run ./cmd/posture-guard {{args}}
+    AGENT=1 go run ./cmd/posture-guard {{ args }}
 
 # Run all unit and integration tests
 test:
@@ -27,3 +27,7 @@ lint:
 # Clean build artifacts
 clean:
     rm -rf bin/
+
+# Download project dependencies for local development
+setup:
+    go mod download
