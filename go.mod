@@ -3,7 +3,7 @@ module github.com/MatheusDSantossi/posture-guard
 go 1.26.2
 
 require (
-	github.com/alexgorbatchev/cobra-help-tree/v2 v2.1.0
+	github.com/alexgorbatchev/cobra-help-tree/v4 v4.0.0
 	github.com/spf13/cobra v1.10.2
 )
 
